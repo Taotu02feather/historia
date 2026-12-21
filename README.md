@@ -123,3 +123,7 @@ historia/
 │   └── run_world.py
 └── output/
 ```
+
+## 许可证
+
+[MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。
